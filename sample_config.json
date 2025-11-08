@@ -1,0 +1,8 @@
+{
+    "input_file": "media/uploads/sample.csv",
+    "operations": [
+        {"action": "filter", "column": "region", "value": "East"},
+        {"action": "sort", "column": "sales", "ascending": false}
+    ],
+    "output": { "type": "csv", "file_name": "processed.csv" }
+}
